@@ -1,0 +1,181 @@
+/* Simple styling for the todo app.
+   Nothing clever here - the lesson is the JavaScript, not the CSS. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  color: #666;
+}
+
+/* ---------- forms ---------- */
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 16px;
+  font-size: 15px;
+  color: #ffffff;
+  background: #2563eb;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button.small {
+  margin-top: 0;
+  padding: 6px 12px;
+  font-size: 13px;
+  background: #666;
+}
+
+button.small:hover {
+  background: #444;
+}
+
+/* ---------- links that look like buttons ---------- */
+
+.actions {
+  margin-top: 20px;
+}
+
+.button {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 10px 16px;
+  color: #ffffff;
+  background: #2563eb;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.button.secondary {
+  background: #666;
+}
+
+.link {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+/* ---------- messages ---------- */
+
+#message {
+  margin-top: 14px;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.success {
+  color: #15803d;
+}
+
+/* ---------- top bar on the todos page ---------- */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* ---------- the todo list ---------- */
+
+#todoList {
+  list-style: none;
+  margin: 20px 0 0 0;
+  padding: 0;
+}
+
+#todoList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+.todo-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+.todo-buttons button {
+  margin-top: 0;
+  margin-left: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.edit-button {
+  background: #666;
+}
+
+.edit-button:hover {
+  background: #444;
+}
+
+.delete-button {
+  background: #b91c1c;
+}
+
+.delete-button:hover {
+  background: #991b1b;
+}
+
+.empty {
+  color: #666;
+  font-size: 14px;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Todos</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="topbar">
+        <!-- JavaScript writes the username in here -->
+        <span id="greeting"></span>
+        <button id="logoutButton" class="small">Logout</button>
+      </div>
+
+      <h1>My Todos</h1>
+
+      <form id="todoForm">
+        <input type="text" id="todoText" placeholder="What do you need to do?" />
+        <button type="submit">Add Todo</button>
+      </form>
+
+      <p id="message"></p>
+
+      <!-- JavaScript fills this list with the todos from the database -->
+      <ul id="todoList"></ul>
+    </div>
+
+    <script src="/js/todos.js"></script>
+  </body>
+</html>

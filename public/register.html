@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Register</h1>
+
+      <!-- The id on the form and on each input is how our
+           JavaScript finds them. See /js/register.js -->
+      <form id="registerForm">
+        <label for="username">Username</label>
+        <input type="text" id="username" />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" />
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" />
+
+        <button type="submit">Create Account</button>
+      </form>
+
+      <!-- Our JavaScript puts error and success text in here -->
+      <p id="message"></p>
+
+      <p class="link">Already have an account? <a href="/login.html">Login</a></p>
+    </div>
+
+    <script src="/js/register.js"></script>
+  </body>
+</html>
